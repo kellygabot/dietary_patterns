@@ -9,3 +9,19 @@ wheels/
 # Virtual environments
 .venv
 /docs/
+
+# Raw & generated data artifacts
+data/raw/
+data/processed/*.parquet
+*.csv
+!data/reference/dri_benchmarks.csv
+
+# Serialized models
+*.joblib
+*.pkl
+
+# Notebooks, caches & local secrets
+.ipynb_checkpoints/
+.pytest_cache/
+.env
+kaggle.json

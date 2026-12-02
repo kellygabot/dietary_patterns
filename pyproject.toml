@@ -1,7 +1,7 @@
 [project]
 name = "dietary-patterns"
 version = "0.1.0"
-description = "Add your description here"
+description = "A Comparative Analysis of K-Means, Gaussian Mixture Models, and HDBSCAN for Clustering Dietary Patterns Using Nutrient Density Normalization"
 readme = "README.md"
 authors = [
     { name = "kellygabot", email = "kellygabot3232006@gmail.com" }
@@ -22,10 +22,14 @@ dependencies = [
 dietary-patterns = "dietary_patterns:main"
 
 [build-system]
-requires = ["uv_build>=0.13.5,<0.14.0"]
-build-backend = "uv_build"
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/dietary_patterns", "models"]
 
 [dependency-groups]
 dev = [
+    "ipykernel>=7.4.0",
     "pytest>=9.2.0",
 ]

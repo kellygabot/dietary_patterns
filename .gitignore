@@ -13,7 +13,6 @@ wheels/
 # Raw & generated data artifacts
 data/raw/
 data/processed/*.parquet
-*.csv
 !data/reference/dri_benchmarks.csv
 
 # Serialized models
